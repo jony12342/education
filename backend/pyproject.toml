@@ -1,0 +1,66 @@
+[tool.poetry]
+name = "education-platform"
+version = "0.1.0"
+description = "全学段智慧教育资源平台 - Smart Education Platform for All Grades"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+tiktoken = "^0.7.0"
+fastapi = "^0.109.0"
+uvicorn = {extras = ["standard"], version = "^0.27.0"}
+sqlalchemy = "^2.0.25"
+alembic = "^1.13.1"
+psycopg2-binary = "^2.9.9"
+pymysql = "^1.1.0"
+cryptography = "^42.0.2"
+pydantic = "^2.5.3"
+pydantic-settings = "^2.1.0"
+python-jose = {extras = ["cryptography"], version = "^3.3.0"}
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+python-multipart = "^0.0.6"
+aiofiles = "^23.2.1"
+redis = {extras = ["hiredis"], version = "^5.0.1"}
+celery = "^5.3.6"
+httpx = "^0.26.0"
+zhipuai = "^2.1.5.20240126"
+langchain = "^0.1.5"
+langchain-openai = "^0.0.5"
+pandas = "^2.2.0"
+numpy = "^1.26.3"
+scikit-learn = "^1.4.0"
+python-dateutil = "^2.8.2"
+pillow = "^10.2.0"
+paddleocr = "^2.7.0"
+opencv-python = "^4.9.0.80"
+pytest = "^7.4.4"
+pytest-asyncio = "^0.23.3"
+pytest-cov = "^4.1.0"
+black = "^24.1.1"
+isort = "^5.13.2"
+flake8 = "^7.0.0"
+mypy = "^1.8.0"
+
+[tool.poetry.group.dev.dependencies]
+ipython = "^8.20.0"
+jupyter = "^1.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+include = '\.pyi?$'
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
